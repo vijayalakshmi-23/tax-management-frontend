@@ -1,0 +1,60 @@
+.page-title {
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.zoho-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.zoho-card h3 {
+  margin-bottom: 15px;
+  color: #1f2937;
+}
+
+.zoho-card label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.zoho-card input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.zoho-card button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 6px;
+  background: #e53935;
+  color: white;
+  cursor: pointer;
+}
+
+.secondary {
+  background: #2563eb;
+}
+
+.highlight {
+  margin-top: 15px;
+  padding: 10px;
+  background: #ecfdf5;
+  color: #065f46;
+  border-radius: 6px;
+  font-weight: bold;
+}

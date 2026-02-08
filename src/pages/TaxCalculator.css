@@ -1,0 +1,45 @@
+.tax-card {
+  background: white;
+  max-width: 500px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.tax-card h2 {
+  margin-bottom: 20px;
+}
+
+.tax-card label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.tax-card input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.tax-card button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #f04f23;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.tax-result {
+  margin-top: 25px;
+  background: #f0fdf4;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
